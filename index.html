@@ -1,0 +1,839 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Roamly designs premium, curated journeys with handpicked stays, local experts, seamless transfers, and on-trip support."
+    />
+    <title>Roamly Travel Co. | Premium Curated Journeys</title>
+    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="css/styles.css" />
+  </head>
+  <body>
+    <header class="site-header" data-header>
+      <a class="brand" href="#home" aria-label="Roamly Travel Co. home">
+        <span class="brand-mark">R</span>
+        <span>Roamly</span>
+      </a>
+
+      <button
+        class="nav-toggle"
+        type="button"
+        aria-label="Toggle navigation"
+        aria-expanded="false"
+        aria-controls="primary-navigation"
+        data-nav-toggle
+      >
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav class="site-nav" id="primary-navigation" data-nav>
+        <a href="#destinations">Places</a>
+        <a href="#journeys">Escapes</a>
+        <a href="#concierge">Trip Design</a>
+        <a class="nav-cta" href="#plan">Plan Your Escape</a>
+      </nav>
+    </header>
+
+    <main>
+      <section
+        class="hero"
+        id="home"
+        role="img"
+        aria-label="Sunlit turquoise coastline with cliffs and a path toward the sea"
+      >
+        <div class="hero-shade"></div>
+        <div class="hero-inner">
+          <div class="hero-copy-block">
+            <p class="eyebrow">Private travel design</p>
+            <h1><span>Curated trips.</span><span>Expertly planned.</span></h1>
+            <p class="hero-copy">
+              Roamly builds premium escapes with cinematic places, handpicked
+              stays, local experts, and calm support from first idea to final
+              transfer.
+            </p>
+            <div class="hero-actions" aria-label="Primary actions">
+              <a class="button button-primary" href="#journeys">Explore Escapes</a>
+              <a class="button button-ghost" href="#plan">Plan My Trip</a>
+            </div>
+          </div>
+
+          <aside class="hero-proof" aria-label="Roamly highlights">
+            <span><strong>4.9/5</strong> rating</span>
+            <span><strong>120+</strong> routes</span>
+            <span><strong>35</strong> countries</span>
+          </aside>
+        </div>
+
+        <form class="trip-finder" aria-label="Find your next journey" data-trip-form>
+          <div class="finder-intro">
+            <strong>Design your escape</strong>
+            <span>Answer a few basics. We shape the route.</span>
+          </div>
+          <label>
+            <span>Destination</span>
+            <input type="text" name="destination" placeholder="Japan, Greece, Bali..." />
+          </label>
+          <label>
+            <span>Month</span>
+            <input type="text" name="month" placeholder="June 2026" />
+          </label>
+          <label>
+            <span>Travel style</span>
+            <select name="style">
+              <option>Slow luxury</option>
+              <option>Culture & food</option>
+              <option>Adventure</option>
+              <option>Family escape</option>
+            </select>
+          </label>
+          <label>
+            <span>Travelers</span>
+            <select name="travelers">
+              <option>2 travelers</option>
+              <option>1 traveler</option>
+              <option>3 travelers</option>
+              <option>4+ travelers</option>
+            </select>
+          </label>
+          <button type="submit">Find My Escape</button>
+        </form>
+      </section>
+
+      <section class="intro-band section" aria-labelledby="intro-title">
+        <div class="intro-shell">
+          <div class="intro-copy">
+            <p class="eyebrow">What Roamly plans</p>
+            <h2 id="intro-title">Every trip detail, shaped into one clear journey.</h2>
+            <p>
+              We turn broad travel ideas into a refined plan with route logic,
+              hotel choices, transfers, local experiences, and breathing room
+              built in from the start.
+            </p>
+
+            <div class="intro-features" aria-label="What every Roamly plan includes">
+              <article>
+                <span>01</span>
+                <strong>Route & pacing</strong>
+                <p>City order, travel days, and arrival timing planned so the journey feels smooth.</p>
+              </article>
+              <article>
+                <span>02</span>
+                <strong>Stays & transfers</strong>
+                <p>Hotels, villas, private drivers, trains, and airport moves matched to your style.</p>
+              </article>
+              <article>
+                <span>03</span>
+                <strong>Experiences & support</strong>
+                <p>Guides, tables, markets, boats, hikes, and on-trip help when plans need to flex.</p>
+              </article>
+            </div>
+          </div>
+
+          <div
+            class="intro-experience destination-carousel"
+            aria-label="Sample designed escapes"
+            data-destination-carousel
+          >
+            <div class="intro-carousel-viewport">
+              <article class="intro-destination is-active" data-carousel-slide aria-hidden="false">
+                <figure class="intro-photo">
+                  <img
+                    src="assets/images/santorini.png"
+                    alt="Emerald rice terraces and palm trees in Bali"
+                  />
+                  <figcaption>
+                    <span>Wellness & culture</span>
+                    <strong>Bali Reset Journey</strong>
+                  </figcaption>
+                </figure>
+
+                <div class="intro-itinerary">
+                  <span class="intro-card-kicker">Sample flow</span>
+                  <h3>A 9-day Bali reset, paced beautifully.</h3>
+                  <ul>
+                    <li><span>Days 1-3</span>Jungle villa, temple guide, slow mornings</li>
+                    <li><span>Days 4-6</span>Coastal suite, private driver, sunset table</li>
+                    <li><span>Days 7-9</span>Spa ritual, beach club, flexible final day</li>
+                  </ul>
+                </div>
+
+                <div class="intro-note">
+                  <span>Included</span>
+                  <strong>Hotels, transfers, guides, dining notes, and on-trip support.</strong>
+                </div>
+              </article>
+
+              <article class="intro-destination" data-carousel-slide aria-hidden="true">
+                <figure class="intro-photo">
+                  <img
+                    src="assets/images/bali.png"
+                    alt="White cliffside buildings and blue domes in Santorini, Greece"
+                  />
+                  <figcaption>
+                    <span>Aegean slow luxury</span>
+                    <strong>Santorini Slow Escape</strong>
+                  </figcaption>
+                </figure>
+
+                <div class="intro-itinerary">
+                  <span class="intro-card-kicker">Sample flow</span>
+                  <h3>A 7-day Greek island escape with caldera views.</h3>
+                  <ul>
+                    <li><span>Days 1-2</span>Cave suite, private arrival, quiet village walk</li>
+                    <li><span>Days 3-5</span>Catamaran sail, vineyard lunch, beach club table</li>
+                    <li><span>Days 6-7</span>Paros ferry, boutique stay, sunset dinner</li>
+                  </ul>
+                </div>
+
+                <div class="intro-note">
+                  <span>Included</span>
+                  <strong>Cliffside hotels, ferry timing, private sail, tables, and transfers.</strong>
+                </div>
+              </article>
+
+              <article class="intro-destination" data-carousel-slide aria-hidden="true">
+                <figure class="intro-photo">
+                  <img
+                    src="assets/images/swiss-alps.png"
+                    alt="Swiss alpine lake, meadow, and snow-capped mountain peaks"
+                  />
+                  <figcaption>
+                    <span>Rail & alpine air</span>
+                    <strong>Swiss Alpine Journey</strong>
+                  </figcaption>
+                </figure>
+
+                <div class="intro-itinerary">
+                  <span class="intro-card-kicker">Sample flow</span>
+                  <h3>An 8-day scenic rail route through lake towns.</h3>
+                  <ul>
+                    <li><span>Days 1-2</span>Lucerne lake hotel, old town guide, slow arrival</li>
+                    <li><span>Days 3-5</span>Panoramic rail, alpine cabin, guided meadow hike</li>
+                    <li><span>Days 6-8</span>Zermatt views, spa afternoon, clean onward transfer</li>
+                  </ul>
+                </div>
+
+                <div class="intro-note">
+                  <span>Included</span>
+                  <strong>Rail seats, lakefront stays, hiking guide, luggage flow, and support.</strong>
+                </div>
+              </article>
+
+              <article class="intro-destination" data-carousel-slide aria-hidden="true">
+                <figure class="intro-photo">
+                  <img
+                    src="assets/images/hero-coast.png"
+                    alt="Sunlit turquoise coastline with cliffs and sea views"
+                  />
+                  <figcaption>
+                    <span>Private coast discovery</span>
+                    <strong>Turquoise Coast Route</strong>
+                  </figcaption>
+                </figure>
+
+                <div class="intro-itinerary">
+                  <span class="intro-card-kicker">Sample flow</span>
+                  <h3>A 6-day coastal plan with quiet coves and local tables.</h3>
+                  <ul>
+                    <li><span>Days 1-2</span>Cliff hotel, coastal drive, sea-view lunch</li>
+                    <li><span>Days 3-4</span>Private boat, hidden beach, village market walk</li>
+                    <li><span>Days 5-6</span>Slow morning, scenic transfer, farewell dinner</li>
+                  </ul>
+                </div>
+
+                <div class="intro-note">
+                  <span>Included</span>
+                  <strong>Driver routes, boutique stays, boat day, dining notes, and timing.</strong>
+                </div>
+              </article>
+
+              <article class="intro-destination" data-carousel-slide aria-hidden="true">
+                <figure class="intro-photo">
+                  <img
+                    src="assets/images/kyoto.png"
+                    alt="Quiet traditional Kyoto lane with wooden ryokan buildings and maple trees"
+                  />
+                  <figcaption>
+                    <span>Heritage & calm</span>
+                    <strong>Kyoto Heritage Route</strong>
+                  </figcaption>
+                </figure>
+
+                <div class="intro-itinerary">
+                  <span class="intro-card-kicker">Sample flow</span>
+                  <h3>A 6-day Japan route with temples, ryokan, and tables.</h3>
+                  <ul>
+                    <li><span>Days 1-2</span>Ryokan stay, temple morning, tea ceremony</li>
+                    <li><span>Days 3-4</span>Arashiyama walk, craft studio, kaiseki dinner</li>
+                    <li><span>Days 5-6</span>Nara day trip, Osaka table, easy rail transfer</li>
+                  </ul>
+                </div>
+
+                <div class="intro-note">
+                  <span>Included</span>
+                  <strong>Ryokan shortlist, guides, rail timing, dining holds, and support.</strong>
+                </div>
+              </article>
+            </div>
+
+            <div class="intro-carousel-arrows" aria-label="Destination image controls">
+              <button
+                class="intro-carousel-arrow intro-carousel-arrow--prev"
+                type="button"
+                aria-label="Previous destination"
+                data-carousel-prev
+              ></button>
+              <button
+                class="intro-carousel-arrow intro-carousel-arrow--next"
+                type="button"
+                aria-label="Next destination"
+                data-carousel-next
+              ></button>
+            </div>
+
+            <div class="intro-carousel-controls" aria-label="Destination carousel controls">
+              <div class="intro-carousel-dots" aria-label="Choose destination">
+                <button class="is-active" type="button" data-carousel-dot aria-current="true">
+                  Bali
+                </button>
+                <button type="button" data-carousel-dot aria-current="false">Greece</button>
+                <button type="button" data-carousel-dot aria-current="false">Alps</button>
+                <button type="button" data-carousel-dot aria-current="false">Coast</button>
+                <button type="button" data-carousel-dot aria-current="false">Kyoto</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section travel-types-section" id="destinations">
+        <div class="section-heading centered">
+          <p class="eyebrow">Choose your travel mode</p>
+          <h2>Move through places, not just between them.</h2>
+          <p>
+            Pick the rhythm of the journey first. Each mode can be shaped
+            around your fitness level, comfort, scenery, and the pace you want
+            to keep.
+          </p>
+        </div>
+
+        <div class="travel-type-grid" aria-label="Roamly travel modes">
+          <article class="travel-type-card">
+            <img
+              src="assets/images/hero-coast.png"
+              alt="Sunlit turquoise coastline with cliffs and sea views"
+            />
+            <span class="travel-type-icon">01</span>
+            <div>
+              <span>Waterways & cycling</span>
+              <h3>Bike + Barge</h3>
+              <p>Cycle scenic routes by day, return to a private floating base each evening.</p>
+              <ul class="travel-mode-meta">
+                <li>Easy luggage flow</li>
+                <li>River towns</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="travel-type-card">
+            <img
+              src="assets/images/kyoto.png"
+              alt="Quiet traditional Kyoto lane with wooden ryokan buildings and maple trees"
+            />
+            <span class="travel-type-icon">02</span>
+            <div>
+              <span>Ride & rest well</span>
+              <h3>Bike + Hotel</h3>
+              <p>Point-to-point rides with boutique stays, luggage transfers, and clean daily pacing.</p>
+              <ul class="travel-mode-meta">
+                <li>Boutique stays</li>
+                <li>Curated routes</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="travel-type-card">
+            <img
+              src="assets/images/swiss-alps.png"
+              alt="Swiss alpine lake, meadow, and snow-capped mountain peaks"
+            />
+            <span class="travel-type-icon">03</span>
+            <div>
+              <span>Trails & slow scenery</span>
+              <h3>Hiking + Walking</h3>
+              <p>Guided or self-guided trails with comfortable stops, mountain views, and rest days.</p>
+              <ul class="travel-mode-meta">
+                <li>Trail notes</li>
+                <li>Flexible levels</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="travel-type-card">
+            <img
+              src="assets/images/santorini.png"
+              alt="Emerald rice terraces and palm trees in Bali, Indonesia"
+            />
+            <span class="travel-type-icon">04</span>
+            <div>
+              <span>Mixed active days</span>
+              <h3>Multi-Adventure</h3>
+              <p>Blend cycling, hiking, boats, food, culture, and scenic transfers into one route.</p>
+              <ul class="travel-mode-meta">
+                <li>Varied activity</li>
+                <li>Private moments</li>
+              </ul>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="journeys-section" id="journeys">
+        <div class="section journey-inner">
+          <div class="journey-grid">
+            <article class="journey-card">
+              <span class="journey-label">Coastal luxury</span>
+              <h3>Aegean Slow Escape</h3>
+              <p>
+                Boutique cave suites, private boat day, vineyard lunch, and
+                low-crowd island routing.
+              </p>
+              <ul>
+                <li>7 days</li>
+                <li>From $2,450</li>
+                <li>Santorini + Paros</li>
+              </ul>
+              <a href="#plan">Plan this route</a>
+            </article>
+
+            <article class="journey-card is-featured">
+              <span class="journey-label">Most requested</span>
+              <h3>Bali Reset Journey</h3>
+              <p>
+                Rice terrace hideaways, spa rituals, guided temples, beach
+                club evenings, and flexible quiet days.
+              </p>
+              <ul>
+                <li>9 days</li>
+                <li>From $2,180</li>
+                <li>Ubud + Uluwatu</li>
+              </ul>
+              <a href="#plan">Plan this route</a>
+            </article>
+
+            <article class="journey-card">
+              <span class="journey-label">Scenic adventure</span>
+              <h3>Alpine Rail & Lakes</h3>
+              <p>
+                Panoramic rail, lakefront stays, mountain cabins, guided hikes,
+                and relaxed transfers.
+              </p>
+              <ul>
+                <li>8 days</li>
+                <li>From $2,760</li>
+                <li>Lucerne + Zermatt</li>
+              </ul>
+              <a href="#plan">Plan this route</a>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section concierge-section" id="concierge">
+        <div class="concierge-copy">
+          <p class="eyebrow">Private trip design</p>
+          <h2>A considered route, built around how you travel.</h2>
+          <p>
+            We turn scattered ideas into one calm travel plan: where to stay,
+            when to move, who to meet, and how each day should feel.
+          </p>
+
+          <div class="concierge-list">
+            <article>
+              <span>01</span>
+              <div>
+                <h3>Route rhythm</h3>
+                <p>City order, transfer timing, and rest days planned so the trip never feels rushed.</p>
+              </div>
+            </article>
+            <article>
+              <span>02</span>
+              <div>
+                <h3>Stays and tables</h3>
+                <p>Hotels, villas, local meals, and special moments selected for mood and quality.</p>
+              </div>
+            </article>
+            <article>
+              <span>03</span>
+              <div>
+                <h3>Travel support</h3>
+                <p>Clean notes, on-trip help, and flexible adjustments when plans need to change.</p>
+              </div>
+            </article>
+          </div>
+
+          <div class="concierge-actions">
+            <a class="button button-primary" href="#plan">Design My Route</a>
+            <span>First route direction in 24 hours</span>
+          </div>
+        </div>
+
+        <div class="concierge-atelier" aria-label="Sample private trip design board">
+          <figure class="concierge-photo">
+            <img
+              src="assets/images/kyoto.png"
+              alt="Quiet traditional Kyoto lane with wooden ryokan buildings and maple trees"
+            />
+            <figcaption>
+              <span>Sample escape</span>
+              <strong>Kyoto Heritage Route</strong>
+            </figcaption>
+          </figure>
+
+          <div class="concierge-route-card">
+            <span class="intro-card-kicker">Planner view</span>
+            <h3>A 6-day route with temples, ryokan, and calm transfers.</h3>
+            <ul>
+              <li><span>Days 1-2</span>Ryokan stay, temple morning, tea ceremony</li>
+              <li><span>Days 3-4</span>Arashiyama walk, craft studio, kaiseki dinner</li>
+              <li><span>Days 5-6</span>Nara day trip, Osaka table, easy rail transfer</li>
+            </ul>
+          </div>
+
+          <div class="concierge-note-card">
+            <span>Included</span>
+            <strong>Hotels, guides, transfer logic, dining notes, and support.</strong>
+          </div>
+        </div>
+      </section>
+
+      <section class="section stories-section" id="stories">
+        <div class="stories-header">
+          <p class="eyebrow">Guest reviews</p>
+          <h2>Simple notes from travelers we planned for.</h2>
+          <p>
+            Short reviews from guests who used Roamly for custom routes,
+            better pacing, stays, transfers, and local recommendations.
+          </p>
+
+          <div class="review-summary" aria-label="Average traveler rating 4.8 out of 5">
+            <span aria-hidden="true">★★★★☆</span>
+            <strong>4.8/5</strong>
+            <p>average rating across featured traveler notes</p>
+          </div>
+        </div>
+
+        <div
+          class="testimonial-carousel"
+          aria-label="Customer testimonial carousel"
+          data-testimonial-carousel
+        >
+          <div class="testimonial-viewport">
+            <div class="testimonial-page is-active" data-carousel-slide aria-hidden="false">
+              <article class="simple-testimonial-card">
+                <div class="simple-review-rating" aria-label="5 out of 5 stars">
+                  <span aria-hidden="true">★★★★★</span><strong>5.0</strong>
+                </div>
+                <p>Roamly made the route easy to understand and perfectly paced.</p>
+                <div class="simple-review-author">
+                  <span>AM</span>
+                  <div><strong>Aarav M.</strong><small>Visited Kyoto, Japan</small></div>
+                </div>
+              </article>
+              <article class="simple-testimonial-card">
+                <div class="simple-review-rating" aria-label="5 out of 5 stars">
+                  <span aria-hidden="true">★★★★★</span><strong>5.0</strong>
+                </div>
+                <p>The hotel choices, ferry timing, and dinner notes were excellent.</p>
+                <div class="simple-review-author">
+                  <span>PS</span>
+                  <div><strong>Priya S.</strong><small>Visited Santorini, Greece</small></div>
+                </div>
+              </article>
+              <article class="simple-testimonial-card">
+                <div class="simple-review-rating" aria-label="5 out of 5 stars">
+                  <span aria-hidden="true">★★★★★</span><strong>5.0</strong>
+                </div>
+                <p>Quiet luxury without stress. Every transfer was already handled.</p>
+                <div class="simple-review-author">
+                  <span>ER</span>
+                  <div><strong>Elena R.</strong><small>Visited Bali, Indonesia</small></div>
+                </div>
+              </article>
+              <article class="simple-testimonial-card">
+                <div class="simple-review-rating" aria-label="4 out of 5 stars">
+                  <span aria-hidden="true">★★★★☆</span><strong>4.0</strong>
+                </div>
+                <p>The rail plan was clear, scenic, and simple to follow each day.</p>
+                <div class="simple-review-author">
+                  <span>ML</span>
+                  <div><strong>Marcus L.</strong><small>Visited Swiss Alps</small></div>
+                </div>
+              </article>
+            </div>
+
+            <div class="testimonial-page" data-carousel-slide aria-hidden="true">
+              <article class="simple-testimonial-card">
+                <div class="simple-review-rating" aria-label="5 out of 5 stars">
+                  <span aria-hidden="true">★★★★★</span><strong>5.0</strong>
+                </div>
+                <p>Our Portugal trip felt personal, not like a copied itinerary.</p>
+                <div class="simple-review-author">
+                  <span>NK</span>
+                  <div><strong>Nisha K.</strong><small>Visited Lisbon & Porto</small></div>
+                </div>
+              </article>
+              <article class="simple-testimonial-card">
+                <div class="simple-review-rating" aria-label="4 out of 5 stars">
+                  <span aria-hidden="true">★★★★☆</span><strong>4.0</strong>
+                </div>
+                <p>Great villa selection and local food suggestions. Very smooth.</p>
+                <div class="simple-review-author">
+                  <span>DH</span>
+                  <div><strong>Daniel H.</strong><small>Visited Ubud & Uluwatu</small></div>
+                </div>
+              </article>
+              <article class="simple-testimonial-card">
+                <div class="simple-review-rating" aria-label="5 out of 5 stars">
+                  <span aria-hidden="true">★★★★★</span><strong>5.0</strong>
+                </div>
+                <p>The Amalfi plan balanced beach time, boats, and relaxed meals.</p>
+                <div class="simple-review-author">
+                  <span>MP</span>
+                  <div><strong>Meera P.</strong><small>Visited Amalfi Coast, Italy</small></div>
+                </div>
+              </article>
+              <article class="simple-testimonial-card">
+                <div class="simple-review-rating" aria-label="5 out of 5 stars">
+                  <span aria-hidden="true">★★★★★</span><strong>5.0</strong>
+                </div>
+                <p>We saved hours of planning and still got a trip that felt ours.</p>
+                <div class="simple-review-author">
+                  <span>TW</span>
+                  <div><strong>Thomas W.</strong><small>Visited Queenstown, New Zealand</small></div>
+                </div>
+              </article>
+            </div>
+
+            <div class="testimonial-page" data-carousel-slide aria-hidden="true">
+              <article class="simple-testimonial-card">
+                <div class="simple-review-rating" aria-label="5 out of 5 stars">
+                  <span aria-hidden="true">★★★★★</span><strong>5.0</strong>
+                </div>
+                <p>The riad, guide, and market timing were all thoughtfully chosen.</p>
+                <div class="simple-review-author">
+                  <span>SA</span>
+                  <div><strong>Sara A.</strong><small>Visited Marrakech, Morocco</small></div>
+                </div>
+              </article>
+              <article class="simple-testimonial-card">
+                <div class="simple-review-rating" aria-label="5 out of 5 stars">
+                  <span aria-hidden="true">★★★★★</span><strong>5.0</strong>
+                </div>
+                <p>Every train, hotel, and lake stop connected without confusion.</p>
+                <div class="simple-review-author">
+                  <span>RD</span>
+                  <div><strong>Rohan D.</strong><small>Visited Lucerne & Zermatt</small></div>
+                </div>
+              </article>
+              <article class="simple-testimonial-card">
+                <div class="simple-review-rating" aria-label="4 out of 5 stars">
+                  <span aria-hidden="true">★★★★☆</span><strong>4.0</strong>
+                </div>
+                <p>Roamly mixed Paris, countryside, and slow days beautifully.</p>
+                <div class="simple-review-author">
+                  <span>AB</span>
+                  <div><strong>Anika B.</strong><small>Visited Paris & Provence</small></div>
+                </div>
+              </article>
+              <article class="simple-testimonial-card">
+                <div class="simple-review-rating" aria-label="5 out of 5 stars">
+                  <span aria-hidden="true">★★★★★</span><strong>5.0</strong>
+                </div>
+                <p>Japan felt easy because the route notes were so clear.</p>
+                <div class="simple-review-author">
+                  <span>JC</span>
+                  <div><strong>James C.</strong><small>Visited Tokyo & Hakone</small></div>
+                </div>
+              </article>
+            </div>
+
+            <div class="testimonial-page" data-carousel-slide aria-hidden="true">
+              <article class="simple-testimonial-card">
+                <div class="simple-review-rating" aria-label="5 out of 5 stars">
+                  <span aria-hidden="true">★★★★★</span><strong>5.0</strong>
+                </div>
+                <p>The city and cave hotel pairing made Turkey feel effortless.</p>
+                <div class="simple-review-author">
+                  <span>FN</span>
+                  <div><strong>Fatima N.</strong><small>Visited Istanbul & Cappadocia</small></div>
+                </div>
+              </article>
+              <article class="simple-testimonial-card">
+                <div class="simple-review-rating" aria-label="4 out of 5 stars">
+                  <span aria-hidden="true">★★★★☆</span><strong>4.0</strong>
+                </div>
+                <p>Beach days, boat time, and transfers were planned with care.</p>
+                <div class="simple-review-author">
+                  <span>LM</span>
+                  <div><strong>Leo M.</strong><small>Visited Phuket & Krabi</small></div>
+                </div>
+              </article>
+              <article class="simple-testimonial-card">
+                <div class="simple-review-rating" aria-label="5 out of 5 stars">
+                  <span aria-hidden="true">★★★★★</span><strong>5.0</strong>
+                </div>
+                <p>Great restaurants and calm sightseeing order. No wasted days.</p>
+                <div class="simple-review-author">
+                  <span>IG</span>
+                  <div><strong>Isha G.</strong><small>Visited Barcelona, Spain</small></div>
+                </div>
+              </article>
+              <article class="simple-testimonial-card">
+                <div class="simple-review-rating" aria-label="5 out of 5 stars">
+                  <span aria-hidden="true">★★★★★</span><strong>5.0</strong>
+                </div>
+                <p>Our Iceland route had the right pace and smart overnight stops.</p>
+                <div class="simple-review-author">
+                  <span>OR</span>
+                  <div><strong>Owen R.</strong><small>Visited Iceland Ring Road</small></div>
+                </div>
+              </article>
+            </div>
+
+            <div class="testimonial-page" data-carousel-slide aria-hidden="true">
+              <article class="simple-testimonial-card">
+                <div class="simple-review-rating" aria-label="5 out of 5 stars">
+                  <span aria-hidden="true">★★★★★</span><strong>5.0</strong>
+                </div>
+                <p>Roamly kept the trip premium but still relaxed and flexible.</p>
+                <div class="simple-review-author">
+                  <span>KT</span>
+                  <div><strong>Kavya T.</strong><small>Visited Dubai & Abu Dhabi</small></div>
+                </div>
+              </article>
+              <article class="simple-testimonial-card">
+                <div class="simple-review-rating" aria-label="4 out of 5 stars">
+                  <span aria-hidden="true">★★★★☆</span><strong>4.0</strong>
+                </div>
+                <p>The island-hopping route had smooth ferries and perfect hotels.</p>
+                <div class="simple-review-author">
+                  <span>NP</span>
+                  <div><strong>Noah P.</strong><small>Visited Athens & Naxos</small></div>
+                </div>
+              </article>
+              <article class="simple-testimonial-card">
+                <div class="simple-review-rating" aria-label="5 out of 5 stars">
+                  <span aria-hidden="true">★★★★★</span><strong>5.0</strong>
+                </div>
+                <p>Clean planning, strong hotel picks, and quick support throughout.</p>
+                <div class="simple-review-author">
+                  <span>AV</span>
+                  <div><strong>Aditi V.</strong><small>Visited Singapore</small></div>
+                </div>
+              </article>
+              <article class="simple-testimonial-card">
+                <div class="simple-review-rating" aria-label="5 out of 5 stars">
+                  <span aria-hidden="true">★★★★★</span><strong>5.0</strong>
+                </div>
+                <p>Banff was scenic, simple, and planned with the right breathing room.</p>
+                <div class="simple-review-author">
+                  <span>MB</span>
+                  <div><strong>Maya B.</strong><small>Visited Banff, Canada</small></div>
+                </div>
+              </article>
+            </div>
+          </div>
+
+          <div class="testimonial-controls" aria-label="Testimonial controls">
+            <button type="button" aria-label="Previous testimonial" data-carousel-prev>
+              <span aria-hidden="true">‹</span>
+            </button>
+            <div class="testimonial-dots" aria-label="Choose testimonial group">
+              <button class="is-active" type="button" data-carousel-dot aria-current="true">
+                <span>1</span>
+              </button>
+              <button type="button" data-carousel-dot aria-current="false">
+                <span>2</span>
+              </button>
+              <button type="button" data-carousel-dot aria-current="false">
+                <span>3</span>
+              </button>
+              <button type="button" data-carousel-dot aria-current="false">
+                <span>4</span>
+              </button>
+              <button type="button" data-carousel-dot aria-current="false">
+                <span>5</span>
+              </button>
+            </div>
+            <button type="button" aria-label="Next testimonial" data-carousel-next>
+              <span aria-hidden="true">›</span>
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <section class="final-cta" id="plan">
+        <div class="section final-cta-inner">
+          <div>
+            <p class="eyebrow">Start planning</p>
+            <h2>Your next trip should feel effortless before it begins.</h2>
+            <p>
+              Send the basics and we will shape a first route direction. This
+              form is frontend-only for now and ready for a backend lead flow.
+            </p>
+          </div>
+
+          <form class="lead-form" aria-label="Trip planning lead form" data-lead-form>
+            <label>
+              <span>Name</span>
+              <input type="text" name="name" placeholder="Your name" required />
+            </label>
+            <label>
+              <span>Email</span>
+              <input type="email" name="email" placeholder="you@example.com" required />
+            </label>
+            <label>
+              <span>Dream destination</span>
+              <input
+                type="text"
+                name="dream-destination"
+                placeholder="Japan, Greece, Peru..."
+              />
+            </label>
+            <button type="submit">Request a Route</button>
+            <p class="form-note" data-form-note aria-live="polite"></p>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div>
+        <a class="brand" href="#home" aria-label="Roamly Travel Co. home">
+          <span class="brand-mark">R</span>
+          <span>Roamly</span>
+        </a>
+        <p>Premium travel planning for journeys that feel considered from end to end.</p>
+      </div>
+      <div>
+        <h2>Explore</h2>
+        <a href="#destinations">Places</a>
+        <a href="#journeys">Escapes</a>
+        <a href="#concierge">Trip Design</a>
+      </div>
+      <div>
+        <h2>Contact</h2>
+        <a href="mailto:hello@roamly.example">hello@roamly.example</a>
+        <a href="tel:+10000000000">+1 000 000 0000</a>
+      </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+  </body>
+</html>
